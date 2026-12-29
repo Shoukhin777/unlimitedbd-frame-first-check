@@ -1,0 +1,14 @@
+# Frame First Check
+
+> A quick first check of beam, column and footing sizes for a regular concrete building frame, before the engineer starts.
+
+- README.md: purpose, file format, accuracy and limits
+- building.py
+- concrete.py
+- example.json
+- frame.py
+- test_tool.py
+- tool.py
+
+Limits: One regular plane frame at a time, with fixed feet. It leaves out twisting, forces along the building, second-order effects, joints, bar details, the slab, punching, settlement and fire. You choose the sideways force; the tool does not work out wind or earthquake loads from a building code.
+It reads the files you name and writes only the outputs you ask for. It uses no network.
